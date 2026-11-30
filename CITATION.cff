@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper (citation will be updated on publication)."
+title: "Disease and health-system dynamics from aggregated series of a hospital cancer registry: a cohort state-space model"
+authors:
+  - family-names: Parro
+    given-names: Vanderlei Cunha
+  - family-names: Cabral
+    given-names: Eduardo Lobo Lustosa
+  - family-names: Cardoso
+    given-names: Lucas Buk
+  - family-names: Peres
+    given-names: Stela Verzinhasse
+  - family-names: Curado
+    given-names: Maria Paula
+  - family-names: Fernandes
+    given-names: Gisele Aparecida
+  - family-names: Toporcov
+    given-names: Tatiana Natasha
