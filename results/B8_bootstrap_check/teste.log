@@ -1,0 +1,8 @@
+custo est (V,phi do est): 1620.55  mediana boot: 1630.26
+inicio=mediana -> custo 1613.44 S60 [82.3, 57.0, 36.8, 12.1] p1 0.188 r1 0.300 6s
+inicio=est -> custo 1613.7 S60 [82.3, 57.0, 36.8, 12.1] 6s
+20 partidas seed 1 custo 1620.55 S60 [82.3, 57.0, 36.8, 12.1] p1 0.188 p3 0.043 r3 0.025 muQ 0.0002 88s
+20 partidas seed 2 custo 1620.53 S60 [82.3, 57.0, 36.8, 12.1] p1 0.188 p3 0.043 r3 0.025 muQ 0.0002 71s
+20 partidas seed 3 custo 1620.55 S60 [82.3, 57.0, 36.8, 12.1] p1 0.188 p3 0.043 r3 0.025 muQ 0.0002 96s
+20 partidas seed 4 custo 1620.52 S60 [82.3, 57.0, 36.8, 12.1] p1 0.188 p3 0.043 r3 0.025 muQ 0.0002 87s
+20 partidas seed 5 custo 1620.53 S60 [82.3, 57.0, 36.8, 12.1] p1 0.188 p3 0.043 r3 0.025 muQ 0.0002 75s
