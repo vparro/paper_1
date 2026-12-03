@@ -25,21 +25,23 @@ Code, aggregated data and worked examples for the paper:
 
 | # | Technique | Page | Notebook | Paper section |
 |---|---|---|---|---|
-| 1 | Cohort model (MC) and exact aggregation into the severity model (MG) | [docs/01_model.md](docs/01_model.md) | `N01_model.ipynb` (planned) | Model |
-| 2 | Estimation: variance-weighted least squares with Kaplan-Meier regularisation | [docs/02_estimation.md](docs/02_estimation.md) | `N02_estimation.ipynb` (planned) | Estimation |
-| 3 | Identifiability: cost profiles and synthetic recovery without progression | [docs/03_identifiability.md](docs/03_identifiability.md) | `N03_identifiability.ipynb` (planned) | Evaluation |
-| 4 | Uncertainty: block bootstrap with Greenwood noise on the Kaplan-Meier curve | [docs/04_bootstrap.md](docs/04_bootstrap.md) | `N04_bootstrap.ipynb` (planned) | Evaluation |
-| 5 | Simulation study (ADEMP): bias, RMSE and coverage | [docs/05_simulation.md](docs/05_simulation.md) | `N05_simulation.ipynb` (planned) | Evaluation |
-| 6 | Temporal validation with rolling origin, naive references and noise floor | [docs/06_validation.md](docs/06_validation.md) | `N06_validation.ipynb` (planned) | Evaluation |
-| 7 | Deconvolution of survival from the series (naive reference) | [docs/07_deconvolution.md](docs/07_deconvolution.md) | `N07_deconvolution.ipynb` (planned) | Evaluation (reference) |
+| 1 | Cohort model (MC) and exact aggregation into the severity model (MG) | [docs/01_model.md](docs/01_model.md) | [N01_model](notebooks/N01_model.ipynb) | Model |
+| 2 | Estimation: variance-weighted least squares with Kaplan-Meier regularisation | [docs/02_estimation.md](docs/02_estimation.md) | [N02_estimation](notebooks/N02_estimation.ipynb) | Estimation |
+| 3 | Identifiability: cost profiles and synthetic recovery without progression | [docs/03_identifiability.md](docs/03_identifiability.md) | [N03_identifiability](notebooks/N03_identifiability.ipynb) | Evaluation |
+| 4 | Uncertainty: block bootstrap with Greenwood noise on the Kaplan-Meier curve | [docs/04_bootstrap.md](docs/04_bootstrap.md) | [N04_bootstrap](notebooks/N04_bootstrap.ipynb) | Evaluation |
+| 5 | Simulation study (ADEMP): bias, RMSE and coverage | [docs/05_simulation.md](docs/05_simulation.md) | [N05_simulation](notebooks/N05_simulation.ipynb) | Evaluation |
+| 6 | Temporal validation with rolling origin, naive references and noise floor | [docs/06_validation.md](docs/06_validation.md) | [N06_validation](notebooks/N06_validation.ipynb) | Evaluation |
+| 7 | Deconvolution of survival from the series (naive reference) | [docs/07_deconvolution.md](docs/07_deconvolution.md) | [N07_deconvolution](notebooks/N07_deconvolution.ipynb) | Evaluation (reference) |
 
-Each notebook has the same shape: a short input cell (cancer, stage, synthetic or real), one call to the technique, and its outputs as a table and a figure. Heavy steps (500 bootstrap replicates, 100 coverage series) run here with a few replicates; the full results are read from `results/`.
+Each notebook has the same shape: a short input cell (cancer, stage, synthetic or real), one call to the technique, and its outputs as a table and a figure. Heavy steps (500 bootstrap replicates, 100 coverage series) run here with a few replicates; the full results are read from `results/`. The notebooks are saved with their outputs, run on synthetic colorectal-like series; each runs in under five minutes on a laptop.
 
 ## Quick start
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt jupyterlab
 jupyter lab notebooks
+# real aggregated data (after the FOSP agreement):
+# PAPER1_DATA=aggregated PAPER1_CANCER=mama jupyter lab notebooks
 ```
 
 ## Data availability and ethics
